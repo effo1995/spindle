@@ -1,0 +1,7 @@
+{
+  "applicationId": "com.spindlegauge.app",
+  "versionCode": 4,
+  "versionName": "0.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/effo1995/spindle/main/downloads/SpindleGauge-0.3.0.apk",
+  "notes": "Adds Check for updates in the app. Keeps guided position comparisons, repeat measurements and corrected display symbols. Install over the previous version to retain saved runs."
+}
