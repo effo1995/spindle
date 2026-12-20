@@ -1,7 +1,7 @@
 {
   "applicationId": "com.spindlegauge.app",
-  "versionCode": 5,
-  "versionName": "0.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/effo1995/spindle/main/downloads/SpindleGauge-0.4.0.apk",
-  "notes": "Cleaner interface with Measure, Compare and More tabs. Clear RPM and position fields, one main measurement button, compact results, visual comparison cards and repeat buttons. Diagnostics, saved readings and updates are in More. Install over the previous version to retain saved runs."
+  "versionCode": 6,
+  "versionName": "0.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/effo1995/spindle/main/downloads/SpindleGauge-0.5.0.apk",
+  "notes": "Adds an automatic five-reading repeatability check (about 43 seconds). Comparisons explicitly stay inconclusive when repeats overlap, changes are within observed variation, or more readings are needed. Run the check at steady test RPM without changing the setup. Saved runs are preserved. This is an empirical repeatability check, not instrument calibration."
 }
